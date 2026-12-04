@@ -63,6 +63,13 @@ vcpkg_installed/
 # debug information files
 *.dwo
 
+# .NET build output
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+.vs/
+
 # test output & cache
 Testing/
 .cache/
