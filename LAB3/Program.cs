@@ -1,6 +1,6 @@
 ﻿using System;
 
-namespace MyApp
+namespace LAB3
 {
     internal class Program
     {
