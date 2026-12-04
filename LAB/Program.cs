@@ -1,9 +1,12 @@
-﻿namespace LAB;
+﻿using System;
 
-class Program
+namespace LAB
 {
-    static void Main(string[] args)
+    internal class Program
     {
-        Console.WriteLine("Hello, World!");
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Hello World!");
+        }
     }
 }
